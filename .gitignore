@@ -16,7 +16,7 @@ env/
 
 # PyInstaller
 build/
-dist/
+# dist/ - 保留exe文件供用户下载
 *.spec
 
 # IDE
@@ -30,5 +30,5 @@ dist/
 .DS_Store
 Thumbs.db
 
-# Project specific - 如果不想上传数据文件，取消下面的注释
+# Project specific 
 # generals_data.txt
